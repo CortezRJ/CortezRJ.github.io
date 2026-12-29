@@ -1,95 +1,105 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Currículo</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f4f4;
-    }
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 20px;
-      background-color: #fff;
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    }
-    h1, h2 {
-      color: #333;
-    }
-    p, li {
-      color: #555;
-    }
-    ul {
-      list-style-type: square;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonardo Cortez | Infraestrutura de TI e Cloud</title>
+<meta name="description" content="Coordenador de Infraestrutura de TI com mais de 20 anos de experiência em servidores, redes, segurança e cloud (Azure e OCI).">
+<meta property="og:title" content="Leonardo Cortez | Infraestrutura de TI e Cloud">
+<meta property="og:image" content="https://github.com/CortezRJ.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5f7;--ink:#14202b;--mut:#4e5f6e;--line:#c5ced6;--unit:#fff;--link:#0b5cad;--led:#14935a}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101820;--ink:#e6edf3;--mut:#9db0c0;--line:#2e3f4f;--unit:#17232e;--link:#6cb6ff;--led:#3ddc91}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main,header,footer{max-width:54rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;line-height:1.15}
+h1{font-size:clamp(2.2rem,7vw,3.6rem)}
+h2{font-size:1.6rem;margin:3.5rem 0 1rem}
+h3{font-size:1.05rem}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+header{display:flex;flex-wrap:wrap-reverse;gap:2rem;align-items:center;padding-top:4rem}
+header>div{flex:1 1 20rem}
+header img{width:11rem;height:11rem;border-radius:50%;border:4px solid var(--unit)}
+.cargo{font-size:1.2rem;color:var(--mut);margin:.75rem 0 1.5rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.75rem}
+.acoes a{border:2px solid var(--link);border-radius:4px;padding:.5rem 1rem;font-weight:600;text-decoration:none}
+.acoes a:first-child{background:var(--link);color:var(--bg)}
+.rack{border:solid var(--line);border-width:2px .9rem;border-radius:4px;background:var(--unit)}
+.u{display:grid;grid-template-columns:13rem 1fr;gap:.5rem 1.5rem;padding:1.1rem 1.25rem;border-bottom:2px solid var(--line)}
+.u:last-child{border:0}
+.u h3::before{content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:var(--led);margin-right:.6rem}
+.u p,.sub{color:var(--mut)}
+ul{list-style:none}
+li{padding:.6rem 0;border-bottom:1px solid var(--line)}
+footer{padding-top:3rem;padding-bottom:2rem;color:var(--mut);font-size:.9rem}
+@media(max-width:36rem){.u{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>Meu Currículo</h1>
-    <h2>Sobre Mim</h2>
-    <p>Com 22 anos de experiência na área de TI, tenho desenvolvido habilidades sólidas em processamento de informações com alto padrão de qualidade e meticulosidade. Sou altamente dedicado ao aprendizado e sempre entrego resultados excepcionais em todas as tarefas que assumo. Além disso, possuo ampla experiência em gestão de equipes, tendo atuado em diversas áreas da minha carreira. Minha trajetória inclui a implantação de sistemas e a gestão de projetos para diversos clientes, o que me levou a viajar por vários estados do país por períodos prolongados.</p>
-
-    <h2>Formação</h2>
-    <ul>
-      <li><strong>Escolaridade:</strong> Universidade Cesumar - Gestão da Tecnologia de Informação (em andamento)</li>
-      <li><strong>Cursos Complementares:</strong>
-        <ul>
-          <li>McAfee ePolicy Orchestrator 4.6 com VirusScan 8.8, Device Control e Host Intrusion Prevention System 8.x - Netsafe Corp</li>
-          <li>Montagem e Manutenção de Micros - ADV Informática Avançada</li>
-          <li>Lei Geral de Proteção de Dados (LGPD) - Fundação Bradesco</li>
-          <li>Segurança em Tecnologia da Informação - Fundação Bradesco</li>
-          <li>Lean Six Sigma White Belt - CertProf</li>
-          <li>Scrum Foundation Professional Certificate (SFPC) - CertProf</li>
-          <li>Cybersecurity Awareness Professional Certification - CAPC™ - CertProf</li>
-        </ul>
-      </li>
-    </ul>
-
-    <h2>Experiência Profissional</h2>
-    <p><strong>CH Master Data | Astrein</strong> - Fevereiro / 2021 - até presente data</p>
-    <p><strong>Coordenador de Infraestrutura de T.I</strong></p>
-    <ul>
-      <li>Coordenação e Gestão de Equipes Multidisciplinares</li>
-      <li>Liderança de equipes multidisciplinares, promovendo trabalho colaborativo e comunicação eficaz entre os membros.</li>
-      <li>Responsável por garantir o cumprimento dos SLAs (Acordos de Nível de Serviço), monitorando e analisando indicadores-chave de desempenho.</li>
-      <li>Gestão de projetos de infraestrutura e segurança da informação, alinhados às necessidades da organização.</li>
-    </ul>
-
-    <h2>Especializações Técnicas</h2>
-    <ul>
-      <li>Instalação e Suporte de Sistemas: Alterdata, Visual Mix e Sênior Sistemas.</li>
-      <li>Administração de Servidores: Virtual Machines (VM), Storages, Active Directory (GPOs, Servidor de Arquivos, DHCP, DNS), IIS, WSUS, DFS, FTP e Linux (Zabbix, Grafana, Suse for SAP Appications).</li>
-      <li>Banco de Dados: Conhecimento em SQL Server.</li>
-      <li>Soluções BluePex: Administração de Firewall UTM, MX Mail Exchange e SM Security Mail.</li>
-      <li>Gerenciamento de Backups: Implementação e monitoramento de soluções de backup.</li>
-      <li>Segurança: Administração de Servidor McAfee ePolicy Orchestrator.</li>
-      <li>Redes: Conhecimento em protocolos e tecnologias de redes LANs e WANs, além de firewall, roteamento e NAT.</li>
-      <li>Nuvem: Implantação e gestão de serviços e servidores em nuvem (OCI, Azure).</li>
-    </ul>
-
-    <h2>Principais Responsabilidades</h2>
-    <ul>
-      <li>Análise e Planejamento: Avaliação de riscos, viabilidade técnica e validação de projetos e soluções de infraestrutura de TI.</li>
-      <li>Inovação e Melhoria Contínua: Identificação e implementação de melhorias em processos e tecnologias.</li>
-      <li>Auditoria e Manutenção: Garantia da conformidade e eficiência dos sistemas e infraestrutura.</li>
-      <li>Coordenação de Equipes: Liderança do time de infraestrutura, promovendo sinergia e alinhamento.</li>
-      <li>Definição de Processos: Elaboração, revisão e manutenção de procedimentos operacionais.</li>
-      <li>Estratégia de Infraestrutura: Definição de diretrizes para infraestrutura de TI, alinhadas às necessidades do negócio.</li>
-      <li>Gestão em Nuvem: Experiência em plataformas como OCI (Oracle Cloud Infrastructure) e Azure.</li>
-      <li>Gestão de Recursos: Planejamento e controle de orçamento e recursos técnicos.</li>
-      <li>Gestão de Contratos e Fornecedores: Administração de relacionamentos com fornecedores e parceiros.</li>
-      <li>Integridade e Disponibilidade: Garantia da integridade e disponibilidade dos sistemas e ativos de TI.</li>
-      <li>Planejamento de Soluções: Prospecção de soluções tecnológicas com valor agregado ao negócio.</li>
-      <li>Relacionamento com Parceiros: Construção e manutenção de relacionamentos estratégicos.</li>
-      <li>Segurança da Informação: Implementação e monitoramento de controles de segurança.</li>
-      <li>Monitoramento de Ativos: Implantação e utilização de ferramentas como Zabbix, Grafana e Wazuh para monitoramento de infraestrutura e segurança.</li>
-    </ul>
+<header>
+  <div>
+    <h1>Leonardo Cortez</h1>
+    <p class="cargo">Coordenador de Infraestrutura de TI, com foco em cloud, segurança e gestão de equipes. Rio de Janeiro.</p>
+    <nav class="acoes">
+      <a href="mailto:leonardocortez@gmail.com">Enviar e-mail</a>
+      <a href="https://www.linkedin.com/in/leonardo-cortez-0abb0a53/">Ver LinkedIn</a>
+      <a href="https://github.com/CortezRJ">Ver GitHub</a>
+    </nav>
   </div>
+  <img src="https://github.com/CortezRJ.png?size=400" alt="Foto de Leonardo Cortez">
+</header>
+<main>
+  <h2>Sobre mim</h2>
+  <p>São mais de 20 anos em TI, e aprendi que tecnologia é sobre resolver problemas reais e ajudar pessoas e empresas a trabalhar melhor. Além da parte técnica, lidero equipe, gerencio projetos e já implantei sistemas em diferentes estados.</p>
+
+  <h2>Experiência atual</h2>
+  <h3>Coordenador de Infraestrutura de TI, CH Master Data | Astrein</h3>
+  <p class="sub">Desde fevereiro de 2021, remoto</p>
+  <p>Participei das auditorias que resultaram na certificação ISO/IEC 27001 e no relatório SOC 1 Type II da empresa.</p>
+
+  <h2>O que eu administro</h2>
+  <div class="rack">
+    <div class="u"><h3>Cloud</h3><p>Migração e gestão de servidores e serviços em Azure e Oracle Cloud (OCI).</p></div>
+    <div class="u"><h3>Servidores</h3><p>Windows e Linux (incluindo SUSE for SAP), Active Directory, GPO, DNS, DHCP, IIS, WSUS, DFS, máquinas virtuais e storages.</p></div>
+    <div class="u"><h3>Redes e firewalls</h3><p>LAN, WAN, roteamento, NAT, firewall UTM BluePex e segurança de e-mail.</p></div>
+    <div class="u"><h3>Segurança</h3><p>CrowdStrike, Bitdefender GravityZone, McAfee ePO e Wazuh.</p></div>
+    <div class="u"><h3>Monitoramento</h3><p>Zabbix e Grafana.</p></div>
+    <div class="u"><h3>Backup e dados</h3><p>Synology, Bacula e SQL Server.</p></div>
+    <div class="u"><h3>Sistemas de gestão</h3><p>Implantação e suporte de Alterdata, Visual Mix e Senior Sistemas.</p></div>
+  </div>
+
+  <h2>Cursos e certificações</h2>
+  <ul>
+    <li>Cybersecurity Awareness Professional Certification (CAPC), CertProf</li>
+    <li>Scrum Foundation Professional Certificate (SFPC), CertProf</li>
+    <li>Lean Six Sigma White Belt, CertProf</li>
+    <li>Segurança em Tecnologia da Informação, Fundação Bradesco</li>
+    <li>Lei Geral de Proteção de Dados (LGPD), Fundação Bradesco</li>
+    <li>McAfee ePO 4.6, VirusScan 8.8, Device Control e HIPS 8.x, Netsafe Corp</li>
+    <li>Montagem e Manutenção de Micros, ADV Informática Avançada</li>
+  </ul>
+
+  <h2>Projetos pessoais</h2>
+  <p class="sub">Sistemas que desenvolvo por conta própria, principalmente em C#. O código é privado.</p>
+  <ul>
+    <li><strong>NailStudioManager</strong>: gestão para estúdio de nail design.</li>
+    <li><strong>Financeiro</strong>: controle de finanças pessoais.</li>
+    <li><strong>RdoObras</strong>: relatório diário de obra (RDO).</li>
+    <li><strong>CentralContatos</strong>: organização de contatos em um só lugar.</li>
+    <li><strong>Radio-IIS-Premium</strong>: player de rádios web hospedado em IIS.</li>
+  </ul>
+
+  <h2>Projetos públicos</h2>
+  <ul>
+    <li><a href="https://github.com/CortezRJ/Redirecionar-HTTP-para-HTTPS-IIS-">Redirecionar HTTP para HTTPS no IIS 10</a>: tutorial passo a passo.</li>
+    <li><a href="https://github.com/CortezRJ/Scripts">Scripts</a>: automações para o dia a dia, como limpeza de arquivos temporários.</li>
+    <li><a href="https://github.com/CortezRJ/CiberSecurity">Cyber Security</a>: guia de estudos com links e ferramentas.</li>
+  </ul>
+</main>
+<footer>Leonardo Cortez, Rio de Janeiro</footer>
 </body>
 </html>
